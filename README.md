@@ -24,3 +24,6 @@ Turn any image into vibrant, colored ASCII art directly in your terminal — bui
 git clone https://github.com/DataZahard/ascii-art-cli.git
 cd ascii-art-cli
 pip install pillow
+```
+
+## Creator - Rohnit Sahu
